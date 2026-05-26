@@ -36,7 +36,6 @@ def send_post_update(post_url, post_details, summary_data="Not Available"):
     
     try:
         payload = {
-            "content": "@here",
             "username": "RedditAI",
             "embeds": [
                 {
